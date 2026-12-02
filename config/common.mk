@@ -198,6 +198,9 @@ else
 endif
 $(call inherit-product-if-exists, vendor/google/pixel/config.mk)
 
+# UDFPS animations
+$(call inherit-product-if-exists, vendor/udfpsanimations/udfpsanimations.mk)
+
 # Lindroid
 ifeq ($(TARGET_BUILD_LINDROID),true)
     $(call inherit-product, vendor/lindroid/lindroid.mk)
